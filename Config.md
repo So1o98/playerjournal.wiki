@@ -14,3 +14,6 @@ Or a crafting restriction like this
 "archers:ranger_armor_chest;smithing:6;20"
 
 If you want to remove restrictions simply remove them from the config entirely.
+
+Changing XP variables is as easy as altering these options for each class in the config 
+![alt](https://i.postimg.cc/fRRjzShk/Xp.png)
