@@ -77,7 +77,7 @@ Use these to inspect a player’s current level, unlocked classes, or check if t
 
 ## 4. Internal Helper Methods
 
-Used internally by your server event listeners (`JournalServerEvents`) to read what other mods have registered:
+Used internally by server event listeners (`JournalServerEvents`) to read what other mods have registered:
 
 * **`getCustomUsage(String itemId)`** $\rightarrow$ Returns the map of code-registered usage restrictions for that item ID.
 * **`getCustomCrafting(String itemId)`** $\rightarrow$ Returns the map of code-registered crafting requirements for that item ID.
