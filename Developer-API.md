@@ -1,6 +1,5 @@
-Player Journal features an API which developers can use to interact with the mod. The following calls are included
+Player Journal features an API which developers can use to interact with the mod. 
 
-Here is a complete breakdown of all the methods available in your `PlayerJournalAPI` class, categorized by what they do.
 
 ---
 
