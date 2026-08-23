@@ -72,15 +72,3 @@ Use these to inspect a player’s current level, unlocked classes, or check if t
 * **Example:** `PlayerJournalAPI.grantCustomXp(serverPlayer, "alchemy", 50.0f);`
 
 
-
----
-
-## 4. Internal Helper Methods
-
-Used internally by server event listeners (`JournalServerEvents`) to read what other mods have registered:
-
-* **`getCustomUsage(String itemId)`** $\rightarrow$ Returns the map of code-registered usage restrictions for that item ID.
-* **`getCustomCrafting(String itemId)`** $\rightarrow$ Returns the map of code-registered crafting requirements for that item ID.
-* **`getCustomCraftingXp(String itemId)`** $\rightarrow$ Returns the float XP reward for crafting that item.
-* **`getCustomBlockUsage(String blockId)`** $\rightarrow$ Returns the map of code-registered block requirements for that block ID.
-* **`getCustomBlockXp(String blockId)`** $\rightarrow$ Returns the float XP reward for breaking/harvesting that block.
