@@ -1,5 +1,5 @@
 *** Registration Methods (For Addon Developers)**
-**Other mods can call these methods during server startup or datapack loading to add their items and blocks to your skill restrictions.**
+* **Other mods can call these methods during server startup or datapack loading to add their items and blocks to your skill restrictions.**
 
 registerUsageRestriction(String itemId, String skill, int requiredLevel)
 Locks an item (like a weapon or tool) from being held or used unless the player meets the required skill level.
@@ -18,7 +18,7 @@ Prevents a block from being broken/harvested without the required skill level, a
 
 
 *** Progression & XP Methods**
-**Methods used to check player stats or award experience.**
+* **Methods used to check player stats or award experience.**
 
 getPlayerLevel(Player player, String skillName)
 Safely retrieves a player's current level in a specific skill. Returns 0 if they have no data.
@@ -40,7 +40,7 @@ The master check to see if a player is allowed to use an item. It automatically 
 
 
 *** Data Retrieval Methods**
-**Methods used internally by the server to look up restrictions on the fly.**
+* **Methods used internally by the server to look up restrictions on the fly.**
 
 getCustomUsage(String itemId) / getCustomInteract(String itemId) / getCustomCrafting(String itemId) / getCustomBlockUsage(String blockId)
 Returns a map containing the specific skill requirements for a given item or block.
